@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "tweets": [
+    "lava_xbt/tweets/1950577121598062763_2025-07-30-15-20-00.000Z/tweet.json",
+    "lava_xbt/tweets/1951066613278712001_2025-07-31-23-45-04.000Z/tweet.json",
+    "lava_xbt/tweets/1954206685263704271_2025-08-09-15-42-35.000Z/tweet.json",
+    "lava_xbt/tweets/1955326698288746612_2025-08-12-17-53-07.000Z/tweet.json",
+    "lava_xbt/tweets/1956059290571301048_2025-08-14-18-24-11.000Z/tweet.json",
+    "lava_xbt/tweets/1957161385840013794_2025-08-17-19-23-31.000Z/tweet.json",
+    "lava_xbt/tweets/1957169610991751475_2025-08-17-19-56-12.000Z/tweet.json",
+    "lava_xbt/tweets/1969861256229294462_2025-09-21-20-28-16.000Z/tweet.json",
+    "lava_xbt/tweets/1975962232375877690_2025-10-08-16-31-22.000Z/tweet.json",
+    "lava_xbt/tweets/1976672564878737651_2025-10-10-15-33-58.000Z/tweet.json",
+    "lava_xbt/tweets/1976676856381223260_2025-10-10-15-51-02.000Z/tweet.json",
+    "lava_xbt/tweets/1976679282580545657_2025-10-10-16-00-40.000Z/tweet.json",
+    "lava_xbt/tweets/1976833211830616514_2025-10-11-02-12-20.000Z/tweet.json",
+    "lava_xbt/tweets/1978965120840511507_2025-10-16-23-23-46.000Z/tweet.json",
+    "lava_xbt/tweets/1978990477463425477_2025-10-17-01-04-32.000Z/tweet.json",
+    "lava_xbt/tweets/1985815390824645086_2025-11-04-21-04-18.000Z/tweet.json"
+  ],
+  "users": [],
+  "slug": "lava_xbt",
+  "handle": "@lava_xbt",
+  "name": "LavaXBT",
+  "avatar": null,
+  "lastCapturedAt": "2026-11-28T01:33:16.865Z"
+}

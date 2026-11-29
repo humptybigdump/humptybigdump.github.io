@@ -1,6 +1,7 @@
 {
   "version": 2,
   "tweets": [
+    "avotoast/tweets/1920960690732339681_2025-05-09-21-54-53.000Z/tweet.json",
     "avotoast/tweets/1983253232194306083_2025-10-28-19-23-12.000Z/tweet.json"
   ],
   "users": [],
@@ -8,5 +9,5 @@
   "handle": "@avotoast",
   "name": "Avocado Toast",
   "avatar": "avotoast/avatar/avatar.jpg",
-  "lastCapturedAt": "2025-12-27T17:14:41.105Z"
+  "lastCapturedAt": "2026-11-28T01:33:16.865Z"
 }

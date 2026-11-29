@@ -1,12 +1,13 @@
 {
   "version": 2,
   "tweets": [
-    "reetikatrades/tweets/1978824315169546265_2025-10-16-14-04-16.000Z/tweet.json"
+    "reetikatrades/tweets/1978824315169546265_2025-10-16-14-04-16.000Z/tweet.json",
+    "reetikatrades/tweets/2021516505645797585_2026-02-11-09-27-47.000Z/tweet.json"
   ],
   "users": [],
   "slug": "reetikatrades",
   "handle": "@ReetikaTrades",
   "name": "Reetika",
   "avatar": "reetikatrades/avatar/avatar.jpg",
-  "lastCapturedAt": "2025-12-27T17:15:44.460Z"
+  "lastCapturedAt": "2026-11-28T01:33:16.865Z"
 }

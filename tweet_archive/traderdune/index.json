@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "tweets": [
+    "traderdune/tweets/1945288003624067181_2025-07-16-01-02-56.000Z/tweet.json",
+    "traderdune/tweets/1945296740682461695_2025-07-16-01-37-39.000Z/tweet.json",
+    "traderdune/tweets/1946377363589120472_2025-07-19-01-11-40.000Z/tweet.json",
+    "traderdune/tweets/1946378639336943800_2025-07-19-01-16-44.000Z/tweet.json"
+  ],
+  "users": [],
+  "slug": "traderdune",
+  "handle": "@TraderDune",
+  "name": "Trader Dune",
+  "avatar": null,
+  "lastCapturedAt": "2026-11-28T01:33:16.865Z"
+}

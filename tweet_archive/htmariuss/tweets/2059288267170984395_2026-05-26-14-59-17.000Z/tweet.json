@@ -1,0 +1,21 @@
+{
+  "id": "2059288267170984395",
+  "url": "https://x.com/HTMariusS/status/2059288267170984395",
+  "timestamp": "2026-05-26T14:59:17.000Z",
+  "capturedAt": "2026-11-25T03:55:41.571Z",
+  "author": "Marius ⚡🌱 @HTMariusS",
+  "authorName": "Marius ⚡🌱",
+  "authorHandle": "@HTMariusS",
+  "text": "@0xToma77 第一或第二 https://t.co/enKMwfAWIo",
+  "avatar": null,
+  "avatarPath": null,
+  "images": [
+    "media/2059288267170984395_7c4f14babac2cede0a14.jpg"
+  ],
+  "jsonFile": "htmariuss/tweets/2059288267170984395_2026-05-26-14-59-17.000Z/tweet.json",
+  "mediaDir": "media",
+  "userSlug": "htmariuss",
+  "parentId": "2059269347642937528",
+  "parentJsonFile": "0xtoma77/tweets/2059269347642937528_2026-05-26-13-44-06.000Z/tweet.json",
+  "conversationId": "2059248905431446001"
+}

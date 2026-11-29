@@ -2,76 +2,153 @@
   "version": 1,
   "title": "Kynix Tweet Archive",
   "base_url": "https://humptybigdump.github.io",
-  "tweet_count": 395,
-  "capture_count": 412,
+  "tweet_count": 1304,
+  "capture_count": 1321,
   "all_tweets": "/data/all-tweets.jsonl",
   "months": [
     {
-      "month": "2025-12",
+      "month": "2026-11",
+      "count": 4,
+      "html": "/archive/2026/11.html",
+      "json": "/data/2026-11.json",
+      "text": "/data/2026-11.txt"
+    },
+    {
+      "month": "2026-10",
       "count": 14,
+      "html": "/archive/2026/10.html",
+      "json": "/data/2026-10.json",
+      "text": "/data/2026-10.txt"
+    },
+    {
+      "month": "2026-09",
+      "count": 21,
+      "html": "/archive/2026/09.html",
+      "json": "/data/2026-09.json",
+      "text": "/data/2026-09.txt"
+    },
+    {
+      "month": "2026-08",
+      "count": 12,
+      "html": "/archive/2026/08.html",
+      "json": "/data/2026-08.json",
+      "text": "/data/2026-08.txt"
+    },
+    {
+      "month": "2026-07",
+      "count": 4,
+      "html": "/archive/2026/07.html",
+      "json": "/data/2026-07.json",
+      "text": "/data/2026-07.txt"
+    },
+    {
+      "month": "2026-06",
+      "count": 41,
+      "html": "/archive/2026/06.html",
+      "json": "/data/2026-06.json",
+      "text": "/data/2026-06.txt"
+    },
+    {
+      "month": "2026-05",
+      "count": 29,
+      "html": "/archive/2026/05.html",
+      "json": "/data/2026-05.json",
+      "text": "/data/2026-05.txt"
+    },
+    {
+      "month": "2026-04",
+      "count": 4,
+      "html": "/archive/2026/04.html",
+      "json": "/data/2026-04.json",
+      "text": "/data/2026-04.txt"
+    },
+    {
+      "month": "2026-03",
+      "count": 26,
+      "html": "/archive/2026/03.html",
+      "json": "/data/2026-03.json",
+      "text": "/data/2026-03.txt"
+    },
+    {
+      "month": "2026-02",
+      "count": 38,
+      "html": "/archive/2026/02.html",
+      "json": "/data/2026-02.json",
+      "text": "/data/2026-02.txt"
+    },
+    {
+      "month": "2026-01",
+      "count": 25,
+      "html": "/archive/2026/01.html",
+      "json": "/data/2026-01.json",
+      "text": "/data/2026-01.txt"
+    },
+    {
+      "month": "2025-12",
+      "count": 21,
       "html": "/archive/2025/12.html",
       "json": "/data/2025-12.json",
       "text": "/data/2025-12.txt"
     },
     {
       "month": "2025-11",
-      "count": 45,
+      "count": 76,
       "html": "/archive/2025/11.html",
       "json": "/data/2025-11.json",
       "text": "/data/2025-11.txt"
     },
     {
       "month": "2025-10",
-      "count": 69,
+      "count": 121,
       "html": "/archive/2025/10.html",
       "json": "/data/2025-10.json",
       "text": "/data/2025-10.txt"
     },
     {
       "month": "2025-09",
-      "count": 47,
+      "count": 107,
       "html": "/archive/2025/09.html",
       "json": "/data/2025-09.json",
       "text": "/data/2025-09.txt"
     },
     {
       "month": "2025-08",
-      "count": 81,
+      "count": 185,
       "html": "/archive/2025/08.html",
       "json": "/data/2025-08.json",
       "text": "/data/2025-08.txt"
     },
     {
       "month": "2025-07",
-      "count": 98,
+      "count": 256,
       "html": "/archive/2025/07.html",
       "json": "/data/2025-07.json",
       "text": "/data/2025-07.txt"
     },
     {
       "month": "2025-06",
-      "count": 30,
+      "count": 93,
       "html": "/archive/2025/06.html",
       "json": "/data/2025-06.json",
       "text": "/data/2025-06.txt"
     },
     {
       "month": "2025-05",
-      "count": 16,
+      "count": 122,
       "html": "/archive/2025/05.html",
       "json": "/data/2025-05.json",
       "text": "/data/2025-05.txt"
     },
     {
       "month": "2025-04",
-      "count": 6,
+      "count": 91,
       "html": "/archive/2025/04.html",
       "json": "/data/2025-04.json",
       "text": "/data/2025-04.txt"
     },
     {
       "month": "2025-03",
-      "count": 6,
+      "count": 31,
       "html": "/archive/2025/03.html",
       "json": "/data/2025-03.json",
       "text": "/data/2025-03.txt"

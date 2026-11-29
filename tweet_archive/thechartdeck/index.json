@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "tweets": [
+    "thechartdeck/tweets/1953827065087598701_2025-08-08-14-34-07.000Z/tweet.json",
+    "thechartdeck/tweets/1954114583754424772_2025-08-09-09-36-37.000Z/tweet.json",
+    "thechartdeck/tweets/1954522549502517692_2025-08-10-12-37-43.000Z/tweet.json",
+    "thechartdeck/tweets/1959672138329125274_2025-08-24-17-40-21.000Z/tweet.json",
+    "thechartdeck/tweets/1962202474552627528_2025-08-31-17-15-00.000Z/tweet.json",
+    "thechartdeck/tweets/1966616277381677527_2025-09-12-21-33-53.000Z/tweet.json",
+    "thechartdeck/tweets/1984256625755185352_2025-10-31-13-50-19.000Z/tweet.json",
+    "thechartdeck/tweets/1991209708246454281_2025-11-19-18-19-23.000Z/tweet.json",
+    "thechartdeck/tweets/2011462877861814599_2026-01-14-15-38-15.000Z/tweet.json"
+  ],
+  "users": [],
+  "slug": "thechartdeck",
+  "handle": "@TheChartDeck",
+  "name": "The Chart Deck",
+  "avatar": null,
+  "lastCapturedAt": "2026-11-28T01:33:16.865Z"
+}

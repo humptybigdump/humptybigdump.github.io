@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "tweets": [
+    "astronomer_zero/tweets/1918453843073102267_2025-05-02-23-53-33.000Z/tweet.json",
+    "astronomer_zero/tweets/1920980212818604035_2025-05-09-23-12-27.000Z/tweet.json",
+    "astronomer_zero/tweets/1920994920577593597_2025-05-10-00-10-54.000Z/tweet.json",
+    "astronomer_zero/tweets/1925344221286039821_2025-05-22-00-13-28.000Z/tweet.json",
+    "astronomer_zero/tweets/1928607822696296965_2025-05-31-00-21-51.000Z/tweet.json",
+    "astronomer_zero/tweets/1933667783700836610_2025-06-13-23-28-20.000Z/tweet.json",
+    "astronomer_zero/tweets/1934748012942913684_2025-06-16-23-00-46.000Z/tweet.json",
+    "astronomer_zero/tweets/1934748795994296821_2025-06-16-23-03-53.000Z/tweet.json",
+    "astronomer_zero/tweets/1937267163041268058_2025-06-23-21-50-59.000Z/tweet.json",
+    "astronomer_zero/tweets/1938002139781181797_2025-06-25-22-31-31.000Z/tweet.json",
+    "astronomer_zero/tweets/1938735786087846078_2025-06-27-23-06-46.000Z/tweet.json",
+    "astronomer_zero/tweets/1940743004165492843_2025-07-03-12-02-44.000Z/tweet.json",
+    "astronomer_zero/tweets/1943111769146429858_2025-07-10-00-55-21.000Z/tweet.json",
+    "astronomer_zero/tweets/1951033169710567768_2025-07-31-21-32-10.000Z/tweet.json",
+    "astronomer_zero/tweets/1955983920140574782_2025-08-14-13-24-41.000Z/tweet.json",
+    "astronomer_zero/tweets/1958496940880200079_2025-08-21-11-50-32.000Z/tweet.json",
+    "astronomer_zero/tweets/1964808462208205043_2025-09-07-21-50-16.000Z/tweet.json",
+    "astronomer_zero/tweets/2019116231488651666_2026-02-04-18-29-57.000Z/tweet.json"
+  ],
+  "users": [],
+  "slug": "astronomer_zero",
+  "handle": "@astronomer_zero",
+  "name": "Astronomer",
+  "avatar": null,
+  "lastCapturedAt": "2026-11-28T01:33:16.865Z"
+}
