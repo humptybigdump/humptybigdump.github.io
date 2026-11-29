@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://humptybigdump.github.io/sitemap.xml

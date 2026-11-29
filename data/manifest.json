@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "title": "Kynix Tweet Archive",
+  "base_url": "https://humptybigdump.github.io",
+  "tweet_count": 395,
+  "capture_count": 412,
+  "all_tweets": "/data/all-tweets.jsonl",
+  "months": [
+    {
+      "month": "2025-12",
+      "count": 14,
+      "html": "/archive/2025/12.html",
+      "json": "/data/2025-12.json",
+      "text": "/data/2025-12.txt"
+    },
+    {
+      "month": "2025-11",
+      "count": 45,
+      "html": "/archive/2025/11.html",
+      "json": "/data/2025-11.json",
+      "text": "/data/2025-11.txt"
+    },
+    {
+      "month": "2025-10",
+      "count": 69,
+      "html": "/archive/2025/10.html",
+      "json": "/data/2025-10.json",
+      "text": "/data/2025-10.txt"
+    },
+    {
+      "month": "2025-09",
+      "count": 47,
+      "html": "/archive/2025/09.html",
+      "json": "/data/2025-09.json",
+      "text": "/data/2025-09.txt"
+    },
+    {
+      "month": "2025-08",
+      "count": 81,
+      "html": "/archive/2025/08.html",
+      "json": "/data/2025-08.json",
+      "text": "/data/2025-08.txt"
+    },
+    {
+      "month": "2025-07",
+      "count": 98,
+      "html": "/archive/2025/07.html",
+      "json": "/data/2025-07.json",
+      "text": "/data/2025-07.txt"
+    },
+    {
+      "month": "2025-06",
+      "count": 30,
+      "html": "/archive/2025/06.html",
+      "json": "/data/2025-06.json",
+      "text": "/data/2025-06.txt"
+    },
+    {
+      "month": "2025-05",
+      "count": 16,
+      "html": "/archive/2025/05.html",
+      "json": "/data/2025-05.json",
+      "text": "/data/2025-05.txt"
+    },
+    {
+      "month": "2025-04",
+      "count": 6,
+      "html": "/archive/2025/04.html",
+      "json": "/data/2025-04.json",
+      "text": "/data/2025-04.txt"
+    },
+    {
+      "month": "2025-03",
+      "count": 6,
+      "html": "/archive/2025/03.html",
+      "json": "/data/2025-03.json",
+      "text": "/data/2025-03.txt"
+    }
+  ]
+}
