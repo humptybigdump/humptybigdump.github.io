@@ -404,14 +404,14 @@
           return;
         }
 
-        // Legacy fallback: load the monolithic index.json
+        // The monolithic index appends captures at the end.
         const legacy = await fetchJson("index.json");
         const list = Array.isArray(legacy?.tweets) ? legacy.tweets : [];
         if (!list.length) {
           statusEl.textContent = "No archived tweets found.";
           return;
         }
-        await renderBatch(list);
+        await renderBatch(list.slice().reverse());
         statusEl.textContent = "";
       } catch (err) {
         console.error(err);
